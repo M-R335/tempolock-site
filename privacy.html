@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Privacy Policy — TempoLock</title>
+  <meta name="description" content="TempoLock Chrome Extension Privacy Policy — 100% local-first storage, zero telemetry, zero data brokers, and optional Polar.sh license key validation.">
+  <link rel="icon" type="image/png" href="assets/icon128.png">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="top-bar"></div>
+  <header>
+    <div class="container nav">
+      <a class="brand" href="index.html">
+        <img src="assets/icon128.png" alt="TempoLock icon">
+        <span>TempoLock</span>
+      </a>
+      <nav class="nav-links" aria-label="Primary">
+        <a href="index.html">Home</a>
+        <a href="index.html#pricing">Pricing</a>
+        <a href="privacy.html">Privacy</a>
+        <a href="terms.html">Terms</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container-narrow legal-article">
+    <h1>TempoLock Privacy Policy</h1>
+    <div class="legal-meta">
+      Effective Date: December 5, 2026 · Extension: TempoLock — Billable Time Tracker &amp; Focus Blocker (Manifest V3)
+    </div>
+
+    <div class="callout">
+      <strong>Plain-English Summary:</strong> TempoLock runs 100% locally in your browser with zero accounts, zero analytics telemetry, zero ads, and zero data brokers. Your time entries, projects, browsing dwell metrics, focus rules, and exports stay strictly in Chrome's local storage on your device and are never transmitted to us or any third party.
+    </div>
+
+    <h2>1. Data Stored Locally on Your Device</h2>
+    <p>All TempoLock state is stored exclusively on your computer using Chrome's built-in <code>chrome.storage.local</code> API (key <code>tempolock_state_v1</code>) and transient <code>chrome.storage.session</code> storage (for short-lived single-use Challenge Mode unlock tokens). This includes only what you create or enable:</p>
+    <ul>
+      <li><strong>Time Tracking &amp; Projects:</strong> Task descriptions, timestamps, durations, billable flags, tags, optional source tab URL/title when starting a timer from a tab, project names, client names, hourly rates, and optional domain-to-project rules.</li>
+      <li><strong>Focus Blocker &amp; Pomodoro Settings:</strong> Blocked/allowed domains and URL paths, daily allowances, Active Days &amp; Hours schedules, Nuclear Lock end timestamps and scope, Challenge Mode preferences, and Pomodoro settings.</li>
+      <li><strong>Local Website &amp; Gen AI Usage Analytics:</strong> Daily aggregated dwell time and visit counts per hostname (such as <code>github.com</code>, <code>figma.com</code>, <code>chatgpt.com</code>, <code>claude.ai</code>, <code>gemini.google.com</code>) and your custom domain categories, used solely to compute your local Focus Score, Gen AI Analytics, and 7-day trend charts.</li>
+      <li><strong>Billing &amp; Export Preferences:</strong> Currency, time rounding interval, optional invoice prefix/business name/tax rate, theme preference, and (if activated) your TempoLock Pro license key status.</li>
+    </ul>
+
+    <h2>2. Network Requests &amp; Optional Pro License Validation</h2>
+    <ul>
+      <li><strong>100% Offline Core:</strong> Timers, alarms, site blocking, Nuclear Lock, Focus Score calculations, and all file exports (<code>.xlsx</code>, <code>.csv</code>, Markdown, printable HTML/PDF invoices, and <code>.json</code> backups) execute completely offline inside your browser.</li>
+      <li><strong>Optional License Activation Only:</strong> TempoLock makes a single HTTPS request <em>only</em> when you explicitly enter a TempoLock Pro license key and click <strong>Activate</strong>. That request sends strictly the license key string (plus our public Polar organization and benefit IDs) to Polar.sh's Customer Portal License Validation API (<code>https://api.polar.sh/v1/customer-portal/license-keys/validate</code>) to confirm the key is active. No browsing history, time entries, projects, or personal files are ever included.</li>
+      <li><strong>No Remote Code:</strong> All JavaScript, CSS, and HTML are bundled inside the signed Chrome Web Store package under strict MV3 CSP (<code>script-src 'self'; object-src 'self'</code>).</li>
+    </ul>
+
+    <h2>3. Chrome Permissions Explained</h2>
+    <table class="legal-table">
+      <thead>
+        <tr>
+          <th>Permission</th>
+          <th>Purpose</th>
+          <th>Sent Off-Device?</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td><code>storage</code></td>
+          <td>Persist your time entries, projects, focus rules, and local usage analytics in <code>chrome.storage.local</code>.</td>
+          <td>Never</td>
+        </tr>
+        <tr>
+          <td><code>alarms</code></td>
+          <td>Schedule reliable MV3 timers, Pomodoro phases, Nuclear Lock expirations, and optional work-hour reminders.</td>
+          <td>Never</td>
+        </tr>
+        <tr>
+          <td><code>idle</code></td>
+          <td>Detect keyboard/mouse inactivity and prompt you to Keep, Discard, or Split idle time.</td>
+          <td>Never</td>
+        </tr>
+        <tr>
+          <td><code>notifications</code></td>
+          <td>Display local Chrome desktop notifications for Pomodoro transitions, Nuclear Lock completion, and reminders.</td>
+          <td>Never</td>
+        </tr>
+        <tr>
+          <td><code>contextMenus</code></td>
+          <td>Register the right-click <em>"Start TempoLock timer for '...'"</em> shortcut and extension-icon Side Panel shortcut.</td>
+          <td>Never</td>
+        </tr>
+        <tr>
+          <td><code>sidePanel</code></td>
+          <td>Allow optional docking of the TempoLock workspace in Chrome's native Side Panel alongside the toolbar popup.</td>
+          <td>Never</td>
+        </tr>
+        <tr>
+          <td><code>tabs</code></td>
+          <td>Read the active tab's hostname/URL and title locally to measure website/Gen AI dwell time, enforce blocking rules, and redirect blocked pages to TempoLock's local interstitial.</td>
+          <td>Never</td>
+        </tr>
+        <tr>
+          <td><code>declarativeNetRequest</code></td>
+          <td>Register dynamic local block/allow rules during active Nuclear Lock sessions without inspecting HTTP payloads.</td>
+          <td>Never</td>
+        </tr>
+        <tr>
+          <td><code>scripting</code></td>
+          <td>Dynamically register or unregister local <code>src/content-focus.js</code> strictly when you opt into In-App Distraction Shield or Web-App Timer Buttons.</td>
+          <td>Never</td>
+        </tr>
+        <tr>
+          <td><code>optional_host_permissions: &lt;all_urls&gt;</code></td>
+          <td><strong>OFF by default.</strong> Requested via Chrome's runtime permission prompt only if you toggle on In-App Distraction Shield or Web-App Timer Buttons. Revocable anytime in <code>chrome://extensions</code>.</td>
+          <td>Never</td>
+        </tr>
+      </tbody>
+    </table>
+
+    <h2>4. Payments &amp; Merchant of Record (Polar.sh)</h2>
+    <p>Optional TempoLock Pro subscriptions are processed externally by <a href="https://polar.sh" target="_blank" rel="noopener noreferrer">Polar.sh</a> acting as Merchant of Record. Payment card details and billing addresses are handled directly by Polar.sh and Stripe and are never seen by or stored inside the TempoLock extension. Review Polar's privacy practices at <a href="https://polar.sh/legal/privacy" target="_blank" rel="noopener noreferrer">polar.sh/legal/privacy</a>.</p>
+
+    <h2>5. Chrome Web Store User Data Policy &amp; Limited Use</h2>
+    <p>TempoLock does not collect, sell, rent, or transfer user data to third parties. The use of information received from Chrome APIs strictly adheres to the <a href="https://developer.chrome.com/docs/webstore/program-policies/user-data-faq" target="_blank" rel="noopener noreferrer">Chrome Web Store User Data Policy</a>, including the Limited Use requirements.</p>
+
+    <h2>6. Your Control: Export &amp; Delete Anytime</h2>
+    <ul>
+      <li><strong>Export:</strong> Download your entire dataset anytime via JSON Backup, Excel (<code>.xlsx</code>), CSV, or Markdown.</li>
+      <li><strong>Delete:</strong> Click <strong>Reset All Data</strong> in TempoLock Settings to immediately wipe local storage, or uninstall TempoLock from <code>chrome://extensions</code> to remove all stored data permanently.</li>
+    </ul>
+
+    <h2>7. Contact</h2>
+    <p>For privacy questions, data inquiries, or security disclosures, email <a href="mailto:rodriguezmark321@outlook.com">rodriguezmark321@outlook.com</a>.</p>
+  </main>
+
+  <footer>
+    <div class="container footer-row">
+      <div>© 2026 TempoLock</div>
+      <div class="footer-links">
+        <a href="index.html">Home</a>
+        <a href="privacy.html">Privacy Policy</a>
+        <a href="terms.html">Terms of Service</a>
+        <a href="mailto:rodriguezmark321@outlook.com">rodriguezmark321@outlook.com</a>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
