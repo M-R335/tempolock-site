@@ -1,0 +1,392 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>StayFocusd Alternative Without Data Brokers or Upfront All-Sites Permissions — TempoLock</title>
+  <meta name="description" content="Looking for a privacy-first StayFocusd alternative for Chrome? Compare TempoLock's 100% local MV3 storage, zero upfront all-sites permission warning, tamper-resistant Nuclear Lock, Typing/Math Challenge Mode, URL path blocking, and free Excel time tracking.">
+  <link rel="canonical" href="https://m-r335.github.io/tempolock/stayfocusd-alternative/">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="TempoLock">
+  <meta property="og:title" content="StayFocusd Alternative Without Data Brokers or Upfront All-Sites Permissions — TempoLock">
+  <meta property="og:description" content="Compare TempoLock vs. StayFocusd: local-only MV3 storage, zero upfront <all_urls> Chrome warning, non-cancelable Nuclear Lock, Challenge Mode, URL path rules, and built-in billable time tracking.">
+  <meta property="og:url" content="https://m-r335.github.io/tempolock/stayfocusd-alternative/">
+  <meta property="og:image" content="https://m-r335.github.io/tempolock/assets/screenshot-2-focus.png">
+  <meta property="og:image:width" content="1280">
+  <meta property="og:image:height" content="800">
+  <meta property="og:image:alt" content="TempoLock Focus Shield, URL path blocking, and tamper-resistant Nuclear Lock in Chrome">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="StayFocusd Alternative Without Data Brokers — TempoLock">
+  <meta name="twitter:description" content="Local-first MV3 Chrome blocker with Nuclear Lock, Challenge Mode, URL path rules (youtube.com/shorts), and zero upfront <all_urls> warning.">
+  <meta name="twitter:image" content="https://m-r335.github.io/tempolock/assets/screenshot-2-focus.png">
+  <link rel="icon" type="image/png" href="../assets/icon128.png">
+  <link rel="stylesheet" href="../styles.css">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "SoftwareApplication",
+    "name": "TempoLock — Billable Time Tracker & Focus Blocker",
+    "alternateName": "TempoLock",
+    "description": "Privacy-first StayFocusd alternative for Chrome with 100% local MV3 storage, zero upfront <all_urls> permission warning, tamper-resistant Nuclear Lock, Challenge Mode, URL path blocking, and built-in offline billable time tracking.",
+    "url": "https://m-r335.github.io/tempolock/",
+    "installUrl": "https://chromewebstore.google.com/detail/tempolock-%E2%80%94-billable-time/ndnhkhjcdkomjdhkhlacanbbddihpknd",
+    "applicationCategory": "ProductivityApplication",
+    "operatingSystem": "Chrome",
+    "image": "https://m-r335.github.io/tempolock/assets/screenshot-2-focus.png",
+    "offers": [
+      {
+        "@type": "Offer",
+        "name": "TempoLock Free",
+        "price": "0",
+        "priceCurrency": "USD",
+        "url": "https://chromewebstore.google.com/detail/tempolock-%E2%80%94-billable-time/ndnhkhjcdkomjdhkhlacanbbddihpknd"
+      },
+      {
+        "@type": "Offer",
+        "name": "TempoLock Pro (Monthly)",
+        "price": "6.00",
+        "priceCurrency": "USD",
+        "url": "https://buy.polar.sh/polar_cl_2uwxPTgl0hJtYrqJTNR7j8nUe6ezyVCIsJH7k2oMcWi"
+      }
+    ]
+  }
+  </script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "Does TempoLock send browsing history to a data broker or cloud server?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "No. TempoLock stores all focus rules, blocked domains, time entries, and daily usage aggregates strictly inside chrome.storage.local on your device. There are no user accounts, no telemetry SDKs, and no third-party data brokers."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Why doesn't TempoLock trigger Chrome's 'Read and change all your data on all websites' warning at install?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "TempoLock declares <all_urls> strictly under Manifest V3 optional_host_permissions (off by default). Core domain blocking, URL path rules, Nuclear Lock, Challenge Mode, and time tracking work without broad host access; <all_urls> is only requested if you explicitly opt into In-App Feed Shield or Web-App Timer Buttons."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Is TempoLock's Nuclear Lock really free and non-cancelable?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Yes. Nuclear Lock is included in TempoLock Free and enforced inside the Manifest V3 service worker with declarativeNetRequest. Once armed, temporary breaks are disabled and the countdown cannot be canceled or shortened until it expires."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Can I block YouTube Shorts (youtube.com/shorts) without blocking regular YouTube tutorials?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Yes. TempoLock supports exact URL path rules such as youtube.com/shorts or reddit.com/r/all alongside full domain rules, plus an optional In-App Distraction Shield that hides recommendation feeds while keeping direct links and search usable."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "What stays free forever vs. what requires TempoLock Pro?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "All focus blocking features — unlimited block/allow rules, URL path blocking, Daily Allowances, Active Schedules, Nuclear Lock, Typing/Math Challenge Mode, Gen AI Analytics, and 3-sheet Excel (.xlsx) exports — are free forever. Optional TempoLock Pro ($6/mo or $39/yr) adds unlimited client billing projects, unlimited auto-track domain rules, and branded printable/PDF client invoices."
+        }
+      }
+    ]
+  }
+  </script>
+</head>
+<body>
+  <div class="top-bar"></div>
+  <header>
+    <div class="container nav">
+      <a class="brand" href="../">
+        <img src="../assets/icon128.png" alt="TempoLock icon">
+        <span>TempoLock</span>
+      </a>
+      <nav class="nav-links" aria-label="Primary">
+        <a href="../">Overview</a>
+        <a href="../#features">Features</a>
+        <a href="../#pricing">Pricing</a>
+        <a href="../#guides">Guides</a>
+        <a href="../privacy.html">Privacy</a>
+        <a class="btn btn-primary btn-sm" href="https://chromewebstore.google.com/detail/tempolock-%E2%80%94-billable-time/ndnhkhjcdkomjdhkhlacanbbddihpknd" target="_blank" rel="noopener noreferrer">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><circle cx="12" cy="12" r="4"/><line x1="21.17" y1="8" x2="12" y2="8"/><line x1="3.95" y1="6.06" x2="8.54" y2="14"/><line x1="10.88" y1="21.94" x2="15.46" y2="14"/></svg>
+          Add to Chrome — Free
+        </a>
+      </nav>
+      <a class="btn btn-primary btn-sm nav-mobile-cta" href="https://chromewebstore.google.com/detail/tempolock-%E2%80%94-billable-time/ndnhkhjcdkomjdhkhlacanbbddihpknd" target="_blank" rel="noopener noreferrer">Add to Chrome — Free</a>
+    </div>
+  </header>
+
+  <main>
+    <section class="article-hero">
+      <div class="container">
+        <nav class="breadcrumb" aria-label="Breadcrumb">
+          <a href="../">TempoLock</a>
+          <span>/</span>
+          <a href="../#guides">Guides</a>
+          <span>/</span>
+          <span>StayFocusd Alternative</span>
+        </nav>
+        <div class="eyebrow">Focus Blocker Comparison · Manifest V3</div>
+        <h1>StayFocusd Alternative Without Data Brokers or Upfront All-Sites Permissions</h1>
+        <p class="hero-sub">
+          StayFocusd pioneered serious website blocking in Chrome — popularizing the Nuclear Option, Typing Challenge, and daily time allowances. If you want those same battle-tested anti-distraction guardrails in an independent, 100% local Manifest V3 extension (with zero upfront <code>&lt;all_urls&gt;</code> permission warning and built-in billable time tracking), here is how TempoLock compares.
+        </p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="https://chromewebstore.google.com/detail/tempolock-%E2%80%94-billable-time/ndnhkhjcdkomjdhkhlacanbbddihpknd" target="_blank" rel="noopener noreferrer">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><circle cx="12" cy="12" r="4"/><line x1="21.17" y1="8" x2="12" y2="8"/><line x1="3.95" y1="6.06" x2="8.54" y2="14"/><line x1="10.88" y1="21.94" x2="15.46" y2="14"/></svg>
+            Add to Chrome — Free
+          </a>
+          <a class="btn btn-ghost" href="#comparison">Jump to Feature Comparison</a>
+          <a class="btn btn-ghost" href="../privacy.html">Inspect Chrome Permissions</a>
+        </div>
+        <div class="trust-strip">
+          <span><i class="dot"></i> 100% local chrome.storage.local</span>
+          <span><i class="dot dot-cyan"></i> Zero upfront &lt;all_urls&gt; install warning</span>
+          <span><i class="dot dot-crimson"></i> Free Nuclear Lock &amp; Challenge Mode</span>
+          <span><i class="dot dot-amber"></i> Built-in billable timer &amp; free Excel (.xlsx)</span>
+        </div>
+      </div>
+    </section>
+
+    <article class="seo-article">
+      <div class="container">
+        <div class="tldr-box">
+          <h2>TL;DR — Why Longtime StayFocusd Users Switch to TempoLock</h2>
+          <ul>
+            <li><strong>Independent &amp; 100% Local Privacy:</strong> Built by an independent developer and funded transparently by optional Pro subscriptions — never owned by a data-analytics or market-intelligence firm.</li>
+            <li><strong>Minimal Permissions at Install:</strong> Core blocking, URL path rules, Nuclear Lock, and Challenge Mode require zero upfront <code>&lt;all_urls&gt;</code> host permissions. Broad page access is strictly opt-in via <code>optional_host_permissions</code>.</li>
+            <li><strong>Every Hardcore Blocker Control + Time Tracking:</strong> Keep Nuclear Lock, Typing/Math Challenge Mode, Daily Allowances, Active Schedules, and <code>youtube.com/shorts</code> blocking — and gain an offline billable time tracker with free 3-sheet Excel (<code>.xlsx</code>) exports.</li>
+          </ul>
+        </div>
+
+        <section id="comparison" class="seo-section">
+          <h2>Side-by-Side Comparison: TempoLock vs. StayFocusd</h2>
+          <p class="prose-narrow">
+            StayFocusd earned its reputation by giving Chrome users real friction against procrastination. Today, privacy-conscious developers and knowledge workers often evaluate alternatives after StayFocusd's acquisition by Sensor Tower (a digital market-intelligence company) and the shift to Manifest V3. Here is an objective look at where both tools stand.
+          </p>
+
+          <div class="table-scroll">
+            <table class="compare-table">
+              <thead>
+                <tr>
+                  <th>Capability</th>
+                  <th class="col-tempolock">TempoLock (Free Core + Optional Pro)</th>
+                  <th>StayFocusd</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td>Ownership &amp; Business Model</td>
+                  <td class="col-tempolock"><span class="status-yes">✓</span> Independent developer (devArk Extensions); supported directly by optional Pro licenses via Polar.sh.</td>
+                  <td><span class="status-partial">•</span> Acquired by Sensor Tower (digital analytics &amp; market intelligence company); ad/data-era legacy model.</td>
+                </tr>
+                <tr>
+                  <td>Local-Only MV3 Storage</td>
+                  <td class="col-tempolock"><span class="status-yes">✓</span> 100% local in <code>chrome.storage.local</code>; zero user accounts, zero browsing telemetry, zero remote code.</td>
+                  <td><span class="status-partial">•</span> Governed by corporate parent privacy policy; requires auditing opt-outs carefully.</td>
+                </tr>
+                <tr>
+                  <td>Upfront <code>&lt;all_urls&gt;</code> Warning</td>
+                  <td class="col-tempolock"><span class="status-yes">✓</span> None at install. Broad host access uses <code>optional_host_permissions</code> (off by default; only requested for In-App Feed Shield or Web-App Timer Buttons).</td>
+                  <td><span class="status-no">✕</span> Requests broad site access upfront during Chrome installation.</td>
+                </tr>
+                <tr>
+                  <td>Nuclear Option (Non-Cancelable)</td>
+                  <td class="col-tempolock"><span class="status-yes">✓</span> Free forever. Sealed in the MV3 service worker with <code>declarativeNetRequest</code> — cannot be canceled or shortened once armed.</td>
+                  <td><span class="status-yes">✓</span> Signature feature for locking blocked sites or all sites except allowed ones.</td>
+                </tr>
+                <tr>
+                  <td>Challenge Mode</td>
+                  <td class="col-tempolock"><span class="status-yes">✓</span> Free forever. Typing Challenge (strict character-for-character prompt) or Math Challenge before unlocking settings or breaks.</td>
+                  <td><span class="status-yes">✓</span> Classic "Require Challenge" typing prompt before changing settings.</td>
+                </tr>
+                <tr>
+                  <td>URL Path &amp; Subdomain Blocking</td>
+                  <td class="col-tempolock"><span class="status-yes">✓</span> Free forever. Block specific paths like <code>youtube.com/shorts</code> or <code>reddit.com/r/all</code> while keeping useful videos and docs open.</td>
+                  <td><span class="status-yes">✓</span> Supports blocking specific URL paths, subdomains, and full domains.</td>
+                </tr>
+                <tr>
+                  <td>Daily Allowances &amp; Active Schedules</td>
+                  <td class="col-tempolock"><span class="status-yes">✓</span> Free forever. Per-site daily budgets plus Active Days &amp; Hours (e.g., Mon–Fri 09:00–17:00).</td>
+                  <td><span class="status-yes">✓</span> Shared daily time allowance across blocked sites plus Active Days/Hours.</td>
+                </tr>
+                <tr>
+                  <td>In-App Distraction Shield</td>
+                  <td class="col-tempolock"><span class="status-yes">✓</span> Free (opt-in). Hides YouTube Shorts/Home feed, X/Twitter feed, or Reddit feed without blocking the whole site.</td>
+                  <td><span class="status-no">✕</span> URL-level blocking only; does not surgically hide in-page feeds.</td>
+                </tr>
+                <tr>
+                  <td>Offline Billable Timer &amp; Excel Export</td>
+                  <td class="col-tempolock"><span class="status-yes">✓</span> Built-in &amp; Free. Live billable timer (<code>Ctrl+Shift+U</code>), Pomodoro auto-blocking, Idle Recovery, Focus Score, Gen AI Analytics, and native 3-sheet <code>.xlsx</code> exports.</td>
+                  <td><span class="status-no">✕</span> Focus blocker only — requires installing a separate time tracker.</td>
+                </tr>
+                <tr>
+                  <td>UI Modes &amp; Workspace</td>
+                  <td class="col-tempolock"><span class="status-yes">✓</span> Fast 400×590 Toolbar Popup + dockable Chrome Side Panel, Dark &amp; Light themes, Simple Mode &amp; Advanced Mode.</td>
+                  <td><span class="status-partial">•</span> Classic toolbar popup + separate options tab.</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </section>
+
+        <figure class="guide-shot">
+          <img src="../assets/screenshot-2-focus.png" alt="TempoLock Focus Shield showing URL path rules, Daily Allowances, Active Schedules, and Nuclear Lock">
+          <figcaption>TempoLock Focus Shield: block exact URL paths like youtube.com/shorts, configure Active Schedules, or arm a non-cancelable MV3 Nuclear Lock.</figcaption>
+        </figure>
+
+        <section class="seo-section prose-narrow">
+          <h2>Why Zero Upfront <code>&lt;all_urls&gt;</code> Permissions Matter</h2>
+          <p>
+            Most legacy website blockers ask Chrome for <em>"Read and change all your data on all websites"</em> the moment you click Install. That permission allows an extension to inject scripts into banking portals, private company dashboards, and email tabs — even if all you wanted was a domain blocker.
+          </p>
+          <p>
+            TempoLock takes a least-privilege Manifest V3 approach. Core time tracking, domain &amp; URL path blocking, Nuclear Lock, Challenge Mode, and local Focus Score analytics rely strictly on Chrome's <code>tabs</code>, <code>declarativeNetRequest</code>, <code>alarms</code>, <code>idle</code>, and <code>storage</code> APIs. Broad host access (<code>&lt;all_urls&gt;</code>) is isolated inside <code>optional_host_permissions</code> — turned <strong>off by default</strong> and only requested by Chrome's native prompt if you explicitly enable In-App Distraction Shield or Web-App Timer Buttons. You can audit every permission line by line in our <a href="../privacy.html">Privacy Policy</a>.
+          </p>
+
+          <h2>Keeping the Guardrails That Actually Stop Impulse Browsing</h2>
+          <p>
+            Soft blockers fail when a single click turns them off during a moment of boredom. TempoLock preserves the high-friction mechanics StayFocusd fans rely on while modernizing enforcement for Manifest V3:
+          </p>
+          <ul>
+            <li><strong>Tamper-Resistant MV3 Nuclear Lock:</strong> Registers dynamic local rules via <code>declarativeNetRequest</code> in the background service worker and locks UI overrides until the countdown expires. Temporary 5-minute breaks are disabled completely while Nuclear Lock is active.</li>
+            <li><strong>Typing &amp; Math Challenge Mode:</strong> Adds deliberate friction before relaxing a block rule or taking a short break during normal blocking sessions.</li>
+            <li><strong>Surgical URL Path Blocking:</strong> Block <code>youtube.com/shorts</code>, <code>x.com/explore</code>, or <code>reddit.com/r/popular</code> without locking yourself out of engineering talks, documentation threads, or work links.</li>
+            <li><strong>Pomodoro Auto-Blocking:</strong> Start a 25-minute or 50-minute focus sprint and let TempoLock automatically engage your Focus Shield during work intervals, then relax during scheduled breaks.</li>
+          </ul>
+
+          <h2>One Lightweight Extension Instead of Three</h2>
+          <p>
+            Many StayFocusd users pair their blocker with a separate Pomodoro app and a cloud time tracker like Clockify or Toggl. TempoLock combines all three locally: hit <code>Ctrl+Shift+U</code> (<code>Cmd+Shift+U</code> on Mac) to start a billable client timer, let Focus Shield silence distractions automatically, and download a formatted 3-sheet native Excel (<code>.xlsx</code>) workbook at the end of the week — free forever, with zero cloud login.
+          </p>
+        </section>
+
+        <section class="seo-section">
+          <h2>Switch from StayFocusd in Under 2 Minutes</h2>
+          <div class="step-grid">
+            <div class="step-card">
+              <span class="step-num">1</span>
+              <h3>Install TempoLock Free</h3>
+              <p>Add TempoLock from the Chrome Web Store with no account creation and no upfront all-sites permission prompt.</p>
+            </div>
+            <div class="step-card">
+              <span class="step-num">2</span>
+              <h3>Add Blocked Domains &amp; URL Paths</h3>
+              <p>Open the Focus tab and add your top distractions — full domains like <code>x.com</code> or exact paths like <code>youtube.com/shorts</code>.</p>
+            </div>
+            <div class="step-card">
+              <span class="step-num">3</span>
+              <h3>Set Daily Allowances &amp; Active Hours</h3>
+              <p>Switch to Advanced Mode if you want per-site daily allowances, weekday work schedules, or Typing/Math Challenge Mode.</p>
+            </div>
+            <div class="step-card">
+              <span class="step-num">4</span>
+              <h3>Arm Nuclear Lock for Deep Sprints</h3>
+              <p>Need zero loopholes for the next 90 minutes? Arm Nuclear Lock — or pair blocking with a billable Pomodoro timer in one click.</p>
+            </div>
+          </div>
+        </section>
+
+        <section id="faq" class="seo-section">
+          <h2>Frequently Asked Questions</h2>
+          <div class="faq-list">
+            <details class="faq-item" open>
+              <summary>Does TempoLock send browsing history to a data broker or cloud server?</summary>
+              <div class="faq-answer">
+                <p>No. TempoLock stores all focus rules, blocked domains, time entries, and daily usage aggregates strictly inside <code>chrome.storage.local</code> on your device. There are no user accounts, no telemetry SDKs, and no third-party data brokers.</p>
+              </div>
+            </details>
+
+            <details class="faq-item">
+              <summary>Why doesn't TempoLock trigger Chrome's "Read and change all your data on all websites" warning at install?</summary>
+              <div class="faq-answer">
+                <p>TempoLock declares <code>&lt;all_urls&gt;</code> strictly under Manifest V3 <code>optional_host_permissions</code> (off by default). Core domain blocking, URL path rules, Nuclear Lock, Challenge Mode, and time tracking work without broad host access; <code>&lt;all_urls&gt;</code> is only requested if you explicitly opt into In-App Feed Shield or Web-App Timer Buttons.</p>
+              </div>
+            </details>
+
+            <details class="faq-item">
+              <summary>Is TempoLock's Nuclear Lock really free and non-cancelable?</summary>
+              <div class="faq-answer">
+                <p>Yes. Nuclear Lock is included in TempoLock Free and enforced inside the Manifest V3 service worker with <code>declarativeNetRequest</code>. Once armed, temporary breaks are disabled and the countdown cannot be canceled or shortened until it expires.</p>
+              </div>
+            </details>
+
+            <details class="faq-item">
+              <summary>Can I block YouTube Shorts (youtube.com/shorts) without blocking regular YouTube tutorials?</summary>
+              <div class="faq-answer">
+                <p>Yes. TempoLock supports exact URL path rules such as <code>youtube.com/shorts</code> or <code>reddit.com/r/all</code> alongside full domain rules, plus an optional In-App Distraction Shield that hides recommendation feeds while keeping direct links and search usable.</p>
+              </div>
+            </details>
+
+            <details class="faq-item">
+              <summary>What stays free forever vs. what requires TempoLock Pro?</summary>
+              <div class="faq-answer">
+                <p>All focus blocking features — unlimited block/allow rules, URL path blocking, Daily Allowances, Active Schedules, Nuclear Lock, Typing/Math Challenge Mode, Gen AI Analytics, and 3-sheet Excel (<code>.xlsx</code>) exports — are free forever. Optional TempoLock Pro ($6/mo or $39/yr) adds unlimited client billing projects, unlimited auto-track domain rules, and branded printable/PDF client invoices.</p>
+              </div>
+            </details>
+          </div>
+        </section>
+
+        <section class="seo-section">
+          <h2>More TempoLock Guides</h2>
+          <div class="related-guides">
+            <a class="guide-card" href="../offline-clockify-alternative/">
+              <span class="pill-tag pill-emerald" style="width: fit-content;">Time Tracking</span>
+              <h3>Offline Clockify Alternative With No Login</h3>
+              <p>Track billable client hours, recover idle time, and export 3-sheet Excel workbooks completely offline in Chrome.</p>
+              <span class="guide-link">Read Clockify comparison →</span>
+            </a>
+
+            <a class="guide-card" href="../track-chatgpt-claude-gemini-usage/">
+              <span class="pill-tag pill-cyan" style="width: fit-content;">AI Analytics</span>
+              <h3>Track ChatGPT, Claude &amp; Gemini Usage Privately</h3>
+              <p>Measure time across 10+ AI platforms locally alongside your 0–100 Focus Score with zero cloud telemetry.</p>
+              <span class="guide-link">Read Gen AI tracking guide →</span>
+            </a>
+          </div>
+        </section>
+      </div>
+    </article>
+
+    <section class="cta-band">
+      <div class="container">
+        <div class="cta-panel">
+          <h2>Take Back Deep Work Without Trading Away Your Privacy</h2>
+          <p>Install TempoLock free on the Chrome Web Store — Nuclear Lock, Challenge Mode, URL path rules, and Excel time tracking included with zero login walls.</p>
+          <div class="hero-actions" style="margin-bottom: 0;">
+            <a class="btn btn-primary" href="https://chromewebstore.google.com/detail/tempolock-%E2%80%94-billable-time/ndnhkhjcdkomjdhkhlacanbbddihpknd" target="_blank" rel="noopener noreferrer">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><circle cx="12" cy="12" r="4"/><line x1="21.17" y1="8" x2="12" y2="8"/><line x1="3.95" y1="6.06" x2="8.54" y2="14"/><line x1="10.88" y1="21.94" x2="15.46" y2="14"/></svg>
+              Add to Chrome — Free
+            </a>
+            <a class="btn btn-amber" href="https://buy.polar.sh/polar_cl_2uwxPTgl0hJtYrqJTNR7j8nUe6ezyVCIsJH7k2oMcWi" target="_blank" rel="noopener noreferrer">Get TempoLock Pro ($6/mo)</a>
+            <a class="btn btn-ghost" href="https://chromewebstore.google.com/detail/tempolock-%E2%80%94-billable-time/ndnhkhjcdkomjdhkhlacanbbddihpknd/reviews" target="_blank" rel="noopener noreferrer">Read Chrome Store Reviews</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container footer-row">
+      <div>© 2026 TempoLock · Built with privacy-first local storage.</div>
+      <div class="footer-actions">
+        <div class="footer-links">
+          <a href="../">Home</a>
+          <a href="../privacy.html">Privacy Policy</a>
+          <a href="../terms.html">Terms of Service</a>
+          <a href="https://chromewebstore.google.com/detail/tempolock-%E2%80%94-billable-time/ndnhkhjcdkomjdhkhlacanbbddihpknd/reviews" target="_blank" rel="noopener noreferrer">Reviews</a>
+          <a href="mailto:rodriguezmark321@outlook.com">Support</a>
+        </div>
+        <a class="btn btn-primary btn-sm" href="https://chromewebstore.google.com/detail/tempolock-%E2%80%94-billable-time/ndnhkhjcdkomjdhkhlacanbbddihpknd" target="_blank" rel="noopener noreferrer">Add to Chrome — Free</a>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>

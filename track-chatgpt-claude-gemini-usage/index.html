@@ -1,0 +1,433 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>How to Track ChatGPT, Claude, Gemini &amp; Perplexity Usage Privately in Chrome — TempoLock</title>
+  <meta name="description" content="Learn how to track time spent on ChatGPT, Claude, Gemini, Perplexity, Grok, Copilot, and DeepSeek privately in Chrome — manually via browser history or automatically 100% on-device with TempoLock Gen AI Analytics.">
+  <link rel="canonical" href="https://m-r335.github.io/tempolock/track-chatgpt-claude-gemini-usage/">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="TempoLock">
+  <meta property="og:title" content="How to Track ChatGPT, Claude, Gemini &amp; Perplexity Usage Privately in Chrome — TempoLock">
+  <meta property="og:description" content="Track AI assistant time across 10+ platforms (ChatGPT, Claude, Gemini, Perplexity, DeepSeek, Copilot, Grok &amp; more) 100% locally in Chrome alongside your 0–100 Focus Score.">
+  <meta property="og:url" content="https://m-r335.github.io/tempolock/track-chatgpt-claude-gemini-usage/">
+  <meta property="og:image" content="https://m-r335.github.io/tempolock/assets/screenshot-3-analytics.png">
+  <meta property="og:image:width" content="1280">
+  <meta property="og:image:height" content="800">
+  <meta property="og:image:alt" content="TempoLock Focus Score ring, Gen AI Analytics breakdown across ChatGPT, Claude, Gemini, and 7-day activity trend">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Track ChatGPT, Claude, Gemini &amp; Perplexity Usage Privately in Chrome">
+  <meta name="twitter:description" content="Step-by-step manual method + 100% on-device Chrome Gen AI Analytics across 10+ AI tools with zero cloud telemetry or prompt logging.">
+  <meta name="twitter:image" content="https://m-r335.github.io/tempolock/assets/screenshot-3-analytics.png">
+  <link rel="icon" type="image/png" href="../assets/icon128.png">
+  <link rel="stylesheet" href="../styles.css">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "SoftwareApplication",
+    "name": "TempoLock — Billable Time Tracker & Focus Blocker",
+    "alternateName": "TempoLock",
+    "description": "Privacy-first Chrome extension with 100% on-device Gen AI Analytics tracking ChatGPT, Claude, Gemini, Perplexity, Grok, Copilot, DeepSeek, Google AI Studio, Poe, and NotebookLM alongside a daily 0-100 Focus Score and 7-day activity trend.",
+    "url": "https://m-r335.github.io/tempolock/",
+    "installUrl": "https://chromewebstore.google.com/detail/tempolock-%E2%80%94-billable-time/ndnhkhjcdkomjdhkhlacanbbddihpknd",
+    "applicationCategory": "ProductivityApplication",
+    "operatingSystem": "Chrome",
+    "image": "https://m-r335.github.io/tempolock/assets/screenshot-3-analytics.png",
+    "offers": [
+      {
+        "@type": "Offer",
+        "name": "TempoLock Free",
+        "price": "0",
+        "priceCurrency": "USD",
+        "url": "https://chromewebstore.google.com/detail/tempolock-%E2%80%94-billable-time/ndnhkhjcdkomjdhkhlacanbbddihpknd"
+      },
+      {
+        "@type": "Offer",
+        "name": "TempoLock Pro (Monthly)",
+        "price": "6.00",
+        "priceCurrency": "USD",
+        "url": "https://buy.polar.sh/polar_cl_2uwxPTgl0hJtYrqJTNR7j8nUe6ezyVCIsJH7k2oMcWi"
+      }
+    ]
+  }
+  </script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "Does TempoLock read my ChatGPT, Claude, or Gemini prompts or chat conversations?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Never. TempoLock measures active tab dwell time using Chrome's local tabs and idle APIs and stores only aggregated daily duration and visit counts per hostname (e.g., chatgpt.com or claude.ai) inside chrome.storage.local. It does not inject scripts into AI chat pages or read prompt text."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Which Gen AI platforms does TempoLock recognize automatically?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "TempoLock automatically recognizes ChatGPT (chatgpt.com and chat.openai.com), Claude (claude.ai), Gemini (gemini.google.com), Perplexity (perplexity.ai), Grok (grok.com), Copilot (copilot.microsoft.com), DeepSeek (chat.deepseek.com), Google AI Studio (aistudio.google.com), Poe (poe.com), and NotebookLM (notebooklm.google.com), plus any custom AI hostnames you categorize yourself."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Is Gen AI Analytics included in TempoLock Free?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Yes. Daily Gen AI usage breakdowns, the 0-100 Focus Score, the 7-day stacked activity trend, and the Web & AI Usage sheet inside native 3-sheet Excel (.xlsx) exports are all included in TempoLock Free forever."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Does tracking pause when I leave an AI tab open in the background or step away?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Yes. TempoLock only counts active focused tab dwell time and uses Chrome's idle API to stop counting when your keyboard and mouse go inactive, avoiding the inflated numbers you get from manual browser-history estimates."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Can I export my ChatGPT and Claude usage data to Excel or CSV?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Yes. Open the Reports tab and click Excel (.xlsx) to download a free 3-sheet workbook containing Summary, Time Entries, and Web & AI Usage — or export formula-safe CSV, Markdown, or a portable JSON backup."
+        }
+      }
+    ]
+  }
+  </script>
+</head>
+<body>
+  <div class="top-bar"></div>
+  <header>
+    <div class="container nav">
+      <a class="brand" href="../">
+        <img src="../assets/icon128.png" alt="TempoLock icon">
+        <span>TempoLock</span>
+      </a>
+      <nav class="nav-links" aria-label="Primary">
+        <a href="../">Overview</a>
+        <a href="../#features">Features</a>
+        <a href="../#pricing">Pricing</a>
+        <a href="../#guides">Guides</a>
+        <a href="../privacy.html">Privacy</a>
+        <a class="btn btn-primary btn-sm" href="https://chromewebstore.google.com/detail/tempolock-%E2%80%94-billable-time/ndnhkhjcdkomjdhkhlacanbbddihpknd" target="_blank" rel="noopener noreferrer">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><circle cx="12" cy="12" r="4"/><line x1="21.17" y1="8" x2="12" y2="8"/><line x1="3.95" y1="6.06" x2="8.54" y2="14"/><line x1="10.88" y1="21.94" x2="15.46" y2="14"/></svg>
+          Add to Chrome — Free
+        </a>
+      </nav>
+      <a class="btn btn-primary btn-sm nav-mobile-cta" href="https://chromewebstore.google.com/detail/tempolock-%E2%80%94-billable-time/ndnhkhjcdkomjdhkhlacanbbddihpknd" target="_blank" rel="noopener noreferrer">Add to Chrome — Free</a>
+    </div>
+  </header>
+
+  <main>
+    <section class="article-hero">
+      <div class="container">
+        <nav class="breadcrumb" aria-label="Breadcrumb">
+          <a href="../">TempoLock</a>
+          <span>/</span>
+          <a href="../#guides">Guides</a>
+          <span>/</span>
+          <span>Track Gen AI Usage Privately</span>
+        </nav>
+        <div class="eyebrow">Privacy-First Guide · Gen AI Analytics</div>
+        <h1>How to Track ChatGPT, Claude, Gemini &amp; Perplexity Usage Privately in Chrome</h1>
+        <p class="hero-sub">
+          Freelancers, engineers, researchers, and writers now spend hours each week across ChatGPT, Claude, Gemini, Perplexity, and DeepSeek — yet almost nobody knows how much real work time goes to AI prompting versus deep execution or distractions. Here is how to audit your AI assistant time manually today, and how to automate it 100% locally in Chrome with zero cloud telemetry.
+        </p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="https://chromewebstore.google.com/detail/tempolock-%E2%80%94-billable-time/ndnhkhjcdkomjdhkhlacanbbddihpknd" target="_blank" rel="noopener noreferrer">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><circle cx="12" cy="12" r="4"/><line x1="21.17" y1="8" x2="12" y2="8"/><line x1="3.95" y1="6.06" x2="8.54" y2="14"/><line x1="10.88" y1="21.94" x2="15.46" y2="14"/></svg>
+            Add to Chrome — Free
+          </a>
+          <a class="btn btn-ghost" href="#manual-method">Start With Manual Method</a>
+          <a class="btn btn-ghost" href="#automate-privately">Automate On-Device</a>
+        </div>
+        <div class="trust-strip">
+          <span><i class="dot dot-cyan"></i> 10+ AI platforms tracked locally</span>
+          <span><i class="dot"></i> Zero prompt reading or cloud sync</span>
+          <span><i class="dot dot-amber"></i> 0–100 Focus Score + 7-day trend</span>
+          <span><i class="dot dot-crimson"></i> Free forever in TempoLock</span>
+        </div>
+      </div>
+    </section>
+
+    <article class="seo-article">
+      <div class="container">
+        <section class="seo-section">
+          <h2>Why Measuring AI Assistant Time Matters for Freelancers &amp; Engineers</h2>
+          <div class="grid-3">
+            <div class="card">
+              <span class="pill-tag pill-emerald">Client Billing &amp; ROI</span>
+              <h3>Audit Your Real AI Subscription Value</h3>
+              <p>Paying $20/mo each for ChatGPT Plus, Claude Pro, and Perplexity Pro? Seeing exact weekly hours per platform shows which tools actually carry your workflow — and which subscriptions you barely open.</p>
+            </div>
+            <div class="card">
+              <span class="pill-tag pill-amber">Deep Work Hygiene</span>
+              <h3>Catch "Prompt Rabbit Holes" Early</h3>
+              <p>AI chats feel productive, but 45 minutes of circular re-prompting can quietly displace coding or writing. Viewing Gen AI time next to Deep Work and your 0–100 Focus Score keeps sprints grounded.</p>
+            </div>
+            <div class="card">
+              <span class="pill-tag pill-cyan">Zero Data Leakage</span>
+              <h3>Protect NDA Research From Cloud Trackers</h3>
+              <p>Traditional cloud screen-time monitors upload every URL and window title to external servers. Keeping AI usage aggregates strictly in <code>chrome.storage.local</code> eliminates third-party exposure.</p>
+            </div>
+          </div>
+        </section>
+
+        <section id="manual-method" class="seo-section">
+          <h2>Method 1: Estimate AI Usage Manually (No Extension Needed)</h2>
+          <p class="prose-narrow">
+            If you just want a one-time ballpark snapshot without installing anything, you can build a rough weekly audit from Chrome's built-in history in about 15 minutes:
+          </p>
+
+          <div class="step-grid">
+            <div class="step-card">
+              <span class="step-num">1</span>
+              <h3>Filter Chrome History by AI Domain</h3>
+              <p>Open <code>chrome://history</code> and search one hostname at a time: <code>chatgpt.com</code>, <code>claude.ai</code>, <code>gemini.google.com</code>, and <code>perplexity.ai</code>.</p>
+            </div>
+            <div class="step-card">
+              <span class="step-num">2</span>
+              <h3>Group Visits Into Approximate Sessions</h3>
+              <p>Look for clusters of timestamps within 15–30 minutes of each other and log the start/end span for each AI chat block.</p>
+            </div>
+            <div class="step-card">
+              <span class="step-num">3</span>
+              <h3>Tally Weekly Totals in a Spreadsheet</h3>
+              <p>Create columns for <code>Date</code>, <code>Platform</code>, <code>Project / Client</code>, and <code>Est. Minutes</code>, then sum by platform at Friday wrap-up.</p>
+            </div>
+            <div class="step-card">
+              <span class="step-num">4</span>
+              <h3>Know the Blind Spots</h3>
+              <p>Chrome History only logs <em>page loads</em> — not active tab dwell time, idle coffee breaks, or long single-tab chats where the URL never changes.</p>
+            </div>
+          </div>
+        </section>
+
+        <section id="automate-privately" class="seo-section">
+          <h2>Method 2: Automate Privately With TempoLock's On-Device Gen AI Analytics</h2>
+          <p class="prose-narrow">
+            Instead of guessing from browser history — or handing your browsing stream to a cloud activity tracker — TempoLock measures active tab dwell time <strong>100% locally inside Chrome</strong>. It never injects scripts into your AI chats, never inspects prompt text, and never transmits a single hostname off your computer.
+          </p>
+
+          <figure class="guide-shot">
+            <img src="../assets/screenshot-3-analytics.png" alt="TempoLock Analytics tab showing daily Focus Score ring, Gen AI Analytics platform breakdown, and 7-day stacked activity trend">
+            <figcaption>TempoLock Analytics: daily 0–100 Focus Score, automatic Gen AI platform breakdown, and 7-day Work vs. Gen AI vs. Distraction trend — computed 100% on-device.</figcaption>
+          </figure>
+
+          <h3>10+ Gen AI Platforms Recognized Automatically Out of the Box</h3>
+          <p class="prose-narrow">
+            TempoLock classifies active tab hostnames locally across 11 built-in AI domains (10 major platforms) and lets you customize domain categories for internal tools or local LLM servers like <code>localhost</code>:
+          </p>
+
+          <div class="platform-grid">
+            <div class="platform-chip">
+              <strong>ChatGPT</strong>
+              <code>chatgpt.com</code>
+            </div>
+            <div class="platform-chip">
+              <strong>Claude</strong>
+              <code>claude.ai</code>
+            </div>
+            <div class="platform-chip">
+              <strong>Gemini</strong>
+              <code>gemini.google.com</code>
+            </div>
+            <div class="platform-chip">
+              <strong>Perplexity</strong>
+              <code>perplexity.ai</code>
+            </div>
+            <div class="platform-chip">
+              <strong>Grok</strong>
+              <code>grok.com</code>
+            </div>
+            <div class="platform-chip">
+              <strong>Copilot</strong>
+              <code>copilot.microsoft.com</code>
+            </div>
+            <div class="platform-chip">
+              <strong>DeepSeek</strong>
+              <code>chat.deepseek.com</code>
+            </div>
+            <div class="platform-chip">
+              <strong>AI Studio</strong>
+              <code>aistudio.google.com</code>
+            </div>
+            <div class="platform-chip">
+              <strong>Poe</strong>
+              <code>poe.com</code>
+            </div>
+            <div class="platform-chip">
+              <strong>NotebookLM</strong>
+              <code>notebooklm.google.com</code>
+            </div>
+          </div>
+          <p class="prose-narrow" style="font-size: 0.9rem; color: var(--text-muted);">
+            Legacy <code>chat.openai.com</code> URLs are automatically folded into ChatGPT totals as well.
+          </p>
+        </section>
+
+        <section class="seo-section">
+          <h2>Compare Tracking Approaches: Manual vs. Cloud Trackers vs. TempoLock</h2>
+          <div class="table-scroll">
+            <table class="compare-table">
+              <thead>
+                <tr>
+                  <th>Factor</th>
+                  <th class="col-tempolock">TempoLock (On-Device MV3)</th>
+                  <th>Manual Chrome History</th>
+                  <th>Cloud Activity Trackers</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td>Active Dwell Accuracy</td>
+                  <td class="col-tempolock"><span class="status-yes">✓</span> Exact focused-tab seconds with idle pause detection.</td>
+                  <td><span class="status-no">✕</span> Only logs URL visits; misses single-tab chat duration.</td>
+                  <td><span class="status-yes">✓</span> Accurate via always-on desktop/browser agents.</td>
+                </tr>
+                <tr>
+                  <td>Cloud Telemetry / Data Brokers</td>
+                  <td class="col-tempolock"><span class="status-yes">✓</span> Zero. Stored strictly in <code>chrome.storage.local</code>.</td>
+                  <td><span class="status-yes">✓</span> Local (unless Chrome Sync history is enabled).</td>
+                  <td><span class="status-no">✕</span> Uploads domain and window-title streams to remote servers.</td>
+                </tr>
+                <tr>
+                  <td>Prompt &amp; DOM Access</td>
+                  <td class="col-tempolock"><span class="status-yes">✓</span> None. Zero upfront <code>&lt;all_urls&gt;</code> permission; reads hostname only.</td>
+                  <td><span class="status-yes">✓</span> None.</td>
+                  <td><span class="status-partial">•</span> Often requires broad OS accessibility or full-page permissions.</td>
+                </tr>
+                <tr>
+                  <td>Focus Score &amp; 7-Day Trend</td>
+                  <td class="col-tempolock"><span class="status-yes">✓</span> Built-in 0–100 Focus Score + Work / Gen AI / Distraction chart.</td>
+                  <td><span class="status-no">✕</span> Manual spreadsheet formulas required.</td>
+                  <td><span class="status-yes">✓</span> Built-in productivity score (often paywalled for history).</td>
+                </tr>
+                <tr>
+                  <td>Native Excel (<code>.xlsx</code>) Export</td>
+                  <td class="col-tempolock"><span class="status-yes">✓</span> Free forever — dedicated <strong>Web &amp; AI Usage</strong> tab inside 3-sheet workbook.</td>
+                  <td><span class="status-partial">•</span> Manual copy-paste into spreadsheet.</td>
+                  <td><span class="status-partial">•</span> Often gated behind monthly SaaS plans.</td>
+                </tr>
+                <tr>
+                  <td>Price &amp; Login</td>
+                  <td class="col-tempolock"><span class="status-yes">✓</span> $0 Free forever · Zero account required.</td>
+                  <td><span class="status-yes">✓</span> Free, but costs 15–20 min/week manually.</td>
+                  <td><span class="status-partial">•</span> Account required; full analytics typically $8–$15/mo.</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </section>
+
+        <section class="seo-section prose-narrow">
+          <h2>How Focus Score &amp; 7-Day Trends Put AI Usage in Context</h2>
+          <p>
+            Raw AI minutes don't tell the whole story on their own — spending 90 minutes in Claude and GitHub shipping a feature is very different from spending 90 minutes bouncing between ChatGPT and YouTube Shorts. TempoLock groups daily browsing locally into four clean buckets: <strong>Work</strong> (<code>github.com</code>, <code>figma.com</code>, <code>linear.app</code>, <code>docs.google.com</code>, <code>localhost</code>, etc.), <strong>Gen AI</strong>, <strong>Neutral</strong>, and <strong>Distraction</strong>.
+          </p>
+          <p>
+            From those local buckets, TempoLock calculates your daily <strong>0–100 Focus Score</strong> and plots a <strong>7-day stacked activity trend</strong> directly inside the Analytics tab. When you want to archive or review a month of AI productivity alongside client billable hours, export a free 3-sheet Excel (<code>.xlsx</code>) report in one click — or wipe local data anytime from Settings.
+          </p>
+        </section>
+
+        <section id="faq" class="seo-section">
+          <h2>Frequently Asked Questions</h2>
+          <div class="faq-list">
+            <details class="faq-item" open>
+              <summary>Does TempoLock read my ChatGPT, Claude, or Gemini prompts or chat conversations?</summary>
+              <div class="faq-answer">
+                <p>Never. TempoLock measures active tab dwell time using Chrome's local <code>tabs</code> and <code>idle</code> APIs and stores only aggregated daily duration and visit counts per hostname (e.g., <code>chatgpt.com</code> or <code>claude.ai</code>) inside <code>chrome.storage.local</code>. It does not inject scripts into AI chat pages or read prompt text.</p>
+              </div>
+            </details>
+
+            <details class="faq-item">
+              <summary>Which Gen AI platforms does TempoLock recognize automatically?</summary>
+              <div class="faq-answer">
+                <p>TempoLock automatically recognizes ChatGPT (<code>chatgpt.com</code> and <code>chat.openai.com</code>), Claude (<code>claude.ai</code>), Gemini (<code>gemini.google.com</code>), Perplexity (<code>perplexity.ai</code>), Grok (<code>grok.com</code>), Copilot (<code>copilot.microsoft.com</code>), DeepSeek (<code>chat.deepseek.com</code>), Google AI Studio (<code>aistudio.google.com</code>), Poe (<code>poe.com</code>), and NotebookLM (<code>notebooklm.google.com</code>), plus any custom AI hostnames you categorize yourself.</p>
+              </div>
+            </details>
+
+            <details class="faq-item">
+              <summary>Is Gen AI Analytics included in TempoLock Free?</summary>
+              <div class="faq-answer">
+                <p>Yes. Daily Gen AI usage breakdowns, the 0–100 Focus Score, the 7-day stacked activity trend, and the Web &amp; AI Usage sheet inside native 3-sheet Excel (<code>.xlsx</code>) exports are all included in TempoLock Free forever.</p>
+              </div>
+            </details>
+
+            <details class="faq-item">
+              <summary>Does tracking pause when I leave an AI tab open in the background or step away?</summary>
+              <div class="faq-answer">
+                <p>Yes. TempoLock only counts active focused tab dwell time and uses Chrome's <code>idle</code> API to stop counting when your keyboard and mouse go inactive, avoiding the inflated numbers you get from manual browser-history estimates.</p>
+              </div>
+            </details>
+
+            <details class="faq-item">
+              <summary>Can I export my ChatGPT and Claude usage data to Excel or CSV?</summary>
+              <div class="faq-answer">
+                <p>Yes. Open the Reports tab and click Excel (<code>.xlsx</code>) to download a free 3-sheet workbook containing Summary, Time Entries, and Web &amp; AI Usage — or export formula-safe CSV, Markdown, or a portable JSON backup.</p>
+              </div>
+            </details>
+          </div>
+        </section>
+
+        <section class="seo-section">
+          <h2>More TempoLock Guides</h2>
+          <div class="related-guides">
+            <a class="guide-card" href="../stayfocusd-alternative/">
+              <span class="pill-tag pill-crimson" style="width: fit-content;">Focus Blocker</span>
+              <h3>StayFocusd Alternative Without Data Brokers</h3>
+              <p>Compare local-only MV3 storage, zero upfront <code>&lt;all_urls&gt;</code> permissions, Nuclear Lock, Challenge Mode, and URL path blocking.</p>
+              <span class="guide-link">Read StayFocusd comparison →</span>
+            </a>
+
+            <a class="guide-card" href="../offline-clockify-alternative/">
+              <span class="pill-tag pill-emerald" style="width: fit-content;">Time Tracking</span>
+              <h3>Offline Clockify Alternative With No Login</h3>
+              <p>Track billable client hours, recover idle time, and export 3-sheet Excel workbooks completely offline in Chrome.</p>
+              <span class="guide-link">Read Clockify comparison →</span>
+            </a>
+          </div>
+        </section>
+      </div>
+    </article>
+
+    <section class="cta-band">
+      <div class="container">
+        <div class="cta-panel">
+          <h2>Measure Your AI Workflow Without Uploading a Single URL</h2>
+          <p>Install TempoLock free on the Chrome Web Store — automatic Gen AI Analytics for 10+ AI platforms, 0–100 Focus Score, Focus Shield, and billable time tracking stored 100% locally.</p>
+          <div class="hero-actions" style="margin-bottom: 0;">
+            <a class="btn btn-primary" href="https://chromewebstore.google.com/detail/tempolock-%E2%80%94-billable-time/ndnhkhjcdkomjdhkhlacanbbddihpknd" target="_blank" rel="noopener noreferrer">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><circle cx="12" cy="12" r="4"/><line x1="21.17" y1="8" x2="12" y2="8"/><line x1="3.95" y1="6.06" x2="8.54" y2="14"/><line x1="10.88" y1="21.94" x2="15.46" y2="14"/></svg>
+              Add to Chrome — Free
+            </a>
+            <a class="btn btn-amber" href="https://buy.polar.sh/polar_cl_2uwxPTgl0hJtYrqJTNR7j8nUe6ezyVCIsJH7k2oMcWi" target="_blank" rel="noopener noreferrer">Get TempoLock Pro ($6/mo)</a>
+            <a class="btn btn-ghost" href="https://chromewebstore.google.com/detail/tempolock-%E2%80%94-billable-time/ndnhkhjcdkomjdhkhlacanbbddihpknd/reviews" target="_blank" rel="noopener noreferrer">Read Chrome Store Reviews</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container footer-row">
+      <div>© 2026 TempoLock · Built with privacy-first local storage.</div>
+      <div class="footer-actions">
+        <div class="footer-links">
+          <a href="../">Home</a>
+          <a href="../privacy.html">Privacy Policy</a>
+          <a href="../terms.html">Terms of Service</a>
+          <a href="https://chromewebstore.google.com/detail/tempolock-%E2%80%94-billable-time/ndnhkhjcdkomjdhkhlacanbbddihpknd/reviews" target="_blank" rel="noopener noreferrer">Reviews</a>
+          <a href="mailto:rodriguezmark321@outlook.com">Support</a>
+        </div>
+        <a class="btn btn-primary btn-sm" href="https://chromewebstore.google.com/detail/tempolock-%E2%80%94-billable-time/ndnhkhjcdkomjdhkhlacanbbddihpknd" target="_blank" rel="noopener noreferrer">Add to Chrome — Free</a>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>

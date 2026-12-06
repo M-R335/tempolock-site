@@ -1,0 +1,408 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Offline Clockify Alternative for Chrome — Billable Time Tracker With No Login — TempoLock</title>
+  <meta name="description" content="Looking for an offline Clockify alternative for Chrome with no account or login wall? Track billable hours locally with Ctrl+Shift+U, Smart Idle Recovery, midnight splits, Pomodoro auto-blocking, and free 3-sheet Excel (.xlsx) exports.">
+  <link rel="canonical" href="https://m-r335.github.io/tempolock/offline-clockify-alternative/">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="TempoLock">
+  <meta property="og:title" content="Offline Clockify Alternative for Chrome — Billable Time Tracker With No Login — TempoLock">
+  <meta property="og:description" content="Zero account creation, zero session timeouts, free hourly billable rates &amp; 3-sheet native Excel (.xlsx) exports, Ctrl+Shift+U shortcut, Idle Recovery, and Pomodoro auto-blocking in Chrome.">
+  <meta property="og:url" content="https://m-r335.github.io/tempolock/offline-clockify-alternative/">
+  <meta property="og:image" content="https://m-r335.github.io/tempolock/assets/screenshot-4-reports.png">
+  <meta property="og:image:width" content="1280">
+  <meta property="og:image:height" content="800">
+  <meta property="og:image:alt" content="TempoLock offline billable time tracker reports with free 3-sheet Excel .xlsx exports and Pro PDF invoices">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Offline Clockify Alternative for Chrome With No Login — TempoLock">
+  <meta name="twitter:description" content="Track billable client hours 100% offline in Chrome with live hourly revenue, Idle Recovery, midnight splits, and free native Excel (.xlsx) exports.">
+  <meta name="twitter:image" content="https://m-r335.github.io/tempolock/assets/screenshot-4-reports.png">
+  <link rel="icon" type="image/png" href="../assets/icon128.png">
+  <link rel="stylesheet" href="../styles.css">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "SoftwareApplication",
+    "name": "TempoLock — Billable Time Tracker & Focus Blocker",
+    "alternateName": "TempoLock",
+    "description": "Offline Clockify alternative for Chrome freelancers and consultants: zero login walls, live billable hourly rates, Ctrl+Shift+U global shortcut, Smart Idle Recovery, automatic midnight splits, Pomodoro auto-blocking, and free 3-sheet Excel (.xlsx) exports.",
+    "url": "https://m-r335.github.io/tempolock/",
+    "installUrl": "https://chromewebstore.google.com/detail/tempolock-%E2%80%94-billable-time/ndnhkhjcdkomjdhkhlacanbbddihpknd",
+    "applicationCategory": "ProductivityApplication",
+    "operatingSystem": "Chrome",
+    "image": "https://m-r335.github.io/tempolock/assets/screenshot-4-reports.png",
+    "offers": [
+      {
+        "@type": "Offer",
+        "name": "TempoLock Free",
+        "price": "0",
+        "priceCurrency": "USD",
+        "url": "https://chromewebstore.google.com/detail/tempolock-%E2%80%94-billable-time/ndnhkhjcdkomjdhkhlacanbbddihpknd"
+      },
+      {
+        "@type": "Offer",
+        "name": "TempoLock Pro (Monthly)",
+        "price": "6.00",
+        "priceCurrency": "USD",
+        "url": "https://buy.polar.sh/polar_cl_2uwxPTgl0hJtYrqJTNR7j8nUe6ezyVCIsJH7k2oMcWi"
+      },
+      {
+        "@type": "Offer",
+        "name": "TempoLock Pro (Annual)",
+        "price": "39.00",
+        "priceCurrency": "USD",
+        "url": "https://buy.polar.sh/polar_cl_2uwxPTgl0hJtYrqJTNR7j8nUe6ezyVCIsJH7k2oMcWi"
+      }
+    ]
+  }
+  </script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "Does TempoLock work completely offline without creating an account?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Yes. TempoLock requires zero account signup, email address, or cloud login. All timers, projects, hourly rates, focus rules, and reports run locally inside Chrome via chrome.storage.local and Manifest V3 alarms, so flights or dropped Wi-Fi never interrupt a running session."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "How does Smart Idle Recovery handle stepping away from the keyboard?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "When Chrome detects inactivity while a timer is running, TempoLock prompts you on return to Keep the idle minutes (e.g., for an offline phone call), Discard them from the entry, or Split Break to carve the away window out cleanly without losing your task context."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Are native Excel (.xlsx) exports free in TempoLock?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Yes. TempoLock Free includes native 3-sheet Excel (.xlsx) workbooks (Summary, Time Entries, and Web & AI Usage), formula-injection-safe CSV, Markdown tables, and full JSON Backup & Restore with zero subscription required."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "What happens if a late-night billable session crosses midnight?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "TempoLock automatically splits overnight sessions cleanly at 00:00 across calendar days so your daily totals, weekly summaries, and end-of-month client timesheets stay exact."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "When would a freelancer upgrade to TempoLock Pro?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "TempoLock Free covers unlimited time entries, up to 3 active projects, 2 auto-track domain rules, full Focus Shield/Nuclear Lock, and all Excel/CSV/Markdown exports. TempoLock Pro ($6/mo or $39/yr via Polar.sh) unlocks unlimited client projects, unlimited auto-track domain rules, and branded printable/Save-as-PDF client invoices with custom business info, invoice prefix, rounding, and tax rates."
+        }
+      }
+    ]
+  }
+  </script>
+</head>
+<body>
+  <div class="top-bar"></div>
+  <header>
+    <div class="container nav">
+      <a class="brand" href="../">
+        <img src="../assets/icon128.png" alt="TempoLock icon">
+        <span>TempoLock</span>
+      </a>
+      <nav class="nav-links" aria-label="Primary">
+        <a href="../">Overview</a>
+        <a href="../#features">Features</a>
+        <a href="../#pricing">Pricing</a>
+        <a href="../#guides">Guides</a>
+        <a href="../privacy.html">Privacy</a>
+        <a class="btn btn-primary btn-sm" href="https://chromewebstore.google.com/detail/tempolock-%E2%80%94-billable-time/ndnhkhjcdkomjdhkhlacanbbddihpknd" target="_blank" rel="noopener noreferrer">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><circle cx="12" cy="12" r="4"/><line x1="21.17" y1="8" x2="12" y2="8"/><line x1="3.95" y1="6.06" x2="8.54" y2="14"/><line x1="10.88" y1="21.94" x2="15.46" y2="14"/></svg>
+          Add to Chrome — Free
+        </a>
+      </nav>
+      <a class="btn btn-primary btn-sm nav-mobile-cta" href="https://chromewebstore.google.com/detail/tempolock-%E2%80%94-billable-time/ndnhkhjcdkomjdhkhlacanbbddihpknd" target="_blank" rel="noopener noreferrer">Add to Chrome — Free</a>
+    </div>
+  </header>
+
+  <main>
+    <section class="article-hero">
+      <div class="container">
+        <nav class="breadcrumb" aria-label="Breadcrumb">
+          <a href="../">TempoLock</a>
+          <span>/</span>
+          <a href="../#guides">Guides</a>
+          <span>/</span>
+          <span>Offline Clockify Alternative</span>
+        </nav>
+        <div class="eyebrow">Offline Time Tracking · Freelancer Guide</div>
+        <h1>Offline Clockify Alternative for Chrome — Billable Time Tracker With No Login</h1>
+        <p class="hero-sub">
+          Clockify is a strong cloud timesheet platform for multi-seat agencies that need manager approvals and payroll sync. But if you are an independent freelancer, consultant, or engineer working in Chrome who just wants zero logins, zero session timeouts, live hourly revenue, and free native Excel (<code>.xlsx</code>) exports, TempoLock was engineered for your workflow.
+        </p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="https://chromewebstore.google.com/detail/tempolock-%E2%80%94-billable-time/ndnhkhjcdkomjdhkhlacanbbddihpknd" target="_blank" rel="noopener noreferrer">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><circle cx="12" cy="12" r="4"/><line x1="21.17" y1="8" x2="12" y2="8"/><line x1="3.95" y1="6.06" x2="8.54" y2="14"/><line x1="10.88" y1="21.94" x2="15.46" y2="14"/></svg>
+            Add to Chrome — Free
+          </a>
+          <a class="btn btn-ghost" href="#comparison">Compare TempoLock vs. Clockify</a>
+          <a class="btn btn-ghost" href="../#pricing">View Free vs. Pro</a>
+        </div>
+        <div class="trust-strip">
+          <span><i class="dot"></i> Zero signup or login wall</span>
+          <span><i class="dot dot-amber"></i> Free 3-sheet Excel (.xlsx) &amp; CSV</span>
+          <span><i class="dot dot-cyan"></i> Global Ctrl+Shift+U shortcut</span>
+          <span><i class="dot dot-crimson"></i> Built-in Pomodoro &amp; Focus Blocker</span>
+        </div>
+      </div>
+    </section>
+
+    <article class="seo-article">
+      <div class="container">
+        <div class="tldr-box">
+          <h2>Honest Fit Check: When to Pick TempoLock vs. Clockify</h2>
+          <ul>
+            <li><strong>Pick Clockify</strong> if you manage a team that needs shared workspaces, manager timesheet approvals, GPS/kiosk check-ins, or cross-device mobile-to-web cloud syncing.</li>
+            <li><strong>Pick TempoLock</strong> if you are a solo freelancer, developer, designer, or consultant who wants a 100% offline Chrome timer with zero account creation, zero dropped sessions, free billable rounding &amp; Excel exports, and built-in distraction blocking.</li>
+          </ul>
+        </div>
+
+        <section id="comparison" class="seo-section">
+          <h2>Side-by-Side Comparison: TempoLock vs. Clockify Chrome Extension</h2>
+          <p class="prose-narrow">
+            Cloud time trackers solve team coordination, yet solo Chrome users frequently hit friction from expired auth cookies, mandatory browser-to-web-app roundtrips, and paywalled billing utilities. Here is how TempoLock's local-first architecture compares.
+          </p>
+
+          <div class="table-scroll">
+            <table class="compare-table">
+              <thead>
+                <tr>
+                  <th>Workflow</th>
+                  <th class="col-tempolock">TempoLock (Chrome MV3)</th>
+                  <th>Clockify (Cloud Extension)</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td>Account &amp; Login Wall</td>
+                  <td class="col-tempolock"><span class="status-yes">✓</span> Zero account required. Start tracking billable work 5 seconds after installing.</td>
+                  <td><span class="status-no">✕</span> Mandatory Clockify account and active cloud login required.</td>
+                </tr>
+                <tr>
+                  <td>Offline Reliability &amp; Timeouts</td>
+                  <td class="col-tempolock"><span class="status-yes">✓</span> 100% local (<code>chrome.storage.local</code> + MV3 alarms). Never signs you out or drops timers on flights or spotty Wi-Fi.</td>
+                  <td><span class="status-partial">•</span> Relies on cloud session tokens &amp; API sync; expired sessions or offline gaps can stall extension syncing.</td>
+                </tr>
+                <tr>
+                  <td>Global Shortcut &amp; Workspace</td>
+                  <td class="col-tempolock"><span class="status-yes">✓</span> Instant <code>Ctrl+Shift+U</code> (<code>Cmd+Shift+U</code> on Mac), 1-click Toolbar Popup, right-click tab start, and dockable Chrome Side Panel.</td>
+                  <td><span class="status-partial">•</span> Toolbar popup + full web dashboard needed for reporting and billing setup.</td>
+                </tr>
+                <tr>
+                  <td>Hourly Billable Rates &amp; Rounding</td>
+                  <td class="col-tempolock"><span class="status-yes">✓</span> Free forever. Live ticking billable dollar badge plus 1m, 5m, 6m (tenths of an hour), and 15m rounding.</td>
+                  <td><span class="status-partial">•</span> Hourly rates included; custom time rounding and advanced billing controls require paid plans.</td>
+                </tr>
+                <tr>
+                  <td>Idle Recovery</td>
+                  <td class="col-tempolock"><span class="status-yes">✓</span> Free forever. Choose to <strong>Keep</strong>, <strong>Discard</strong>, or <strong>Split Break</strong> cleanly when returning from inactivity.</td>
+                  <td><span class="status-yes">✓</span> Idle detection available in extension/desktop apps (keep or discard idle span).</td>
+                </tr>
+                <tr>
+                  <td>Automatic Midnight Splits</td>
+                  <td class="col-tempolock"><span class="status-yes">✓</span> Built-in &amp; Free. Cross-midnight work sessions split cleanly at <code>00:00</code> for exact daily and monthly reporting.</td>
+                  <td><span class="status-yes">✓</span> Handled inside cloud reporting summaries.</td>
+                </tr>
+                <tr>
+                  <td>Excel (<code>.xlsx</code>) &amp; Data Ownership</td>
+                  <td class="col-tempolock"><span class="status-yes">✓</span> Free forever. Native 3-sheet Excel workbook (Summary, Time Entries, Web &amp; AI Usage), formula-safe CSV, Markdown, and JSON Backup/Restore.</td>
+                  <td><span class="status-partial">•</span> Web dashboard exports available; custom/branded reports and invoicing require paid tiers.</td>
+                </tr>
+                <tr>
+                  <td>Pomodoro + Focus Blocker</td>
+                  <td class="col-tempolock"><span class="status-yes">✓</span> Built-in &amp; Free. Pomodoro sprints can automatically arm Focus Shield, URL path rules (<code>youtube.com/shorts</code>), and Nuclear Lock.</td>
+                  <td><span class="status-partial">•</span> Built-in Pomodoro reminder, but no website blocker or Nuclear Lock.</td>
+                </tr>
+                <tr>
+                  <td>Client PDF Invoices</td>
+                  <td class="col-tempolock"><span class="status-yes">✓</span> Optional Pro ($6/mo or $39/yr via Polar.sh). Branded printable / Save-as-PDF invoices with business details, invoice prefix, rounding, and tax — generated locally.</td>
+                  <td><span class="status-partial">•</span> Invoicing requires paid Clockify Standard/Pro subscription per seat.</td>
+                </tr>
+                <tr>
+                  <td>Client Confidentiality</td>
+                  <td class="col-tempolock"><span class="status-yes">✓</span> NDA client names, project rates, and task descriptions never leave your browser.</td>
+                  <td><span class="status-partial">•</span> All client names, task notes, and timesheets are stored on remote cloud servers.</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </section>
+
+        <figure class="guide-shot">
+          <img src="../assets/screenshot-4-reports.png" alt="TempoLock Reports tab showing billable totals, free 3-sheet Excel .xlsx export, CSV, Markdown, and Pro PDF invoices">
+          <figcaption>TempoLock Reports: filter by Today, This Week, This Month, Project, or Billable-only and export a formatted 3-sheet Excel (.xlsx) workbook offline in one click.</figcaption>
+        </figure>
+
+        <section class="seo-section prose-narrow">
+          <h2>Built for Independent Billing Precision</h2>
+          <p>
+            Freelance billing falls apart on small edge cases: forgetting to stop the clock before lunch, working past midnight on a launch, or clicking through three tabs just to toggle a timer. TempoLock handles every one of those friction points locally:
+          </p>
+          <ul>
+            <li><strong>Global <code>Ctrl+Shift+U</code> Shortcut:</strong> Start or stop your active timer from any tab without touching the mouse (<code>Cmd+Shift+U</code> on macOS), or right-click any webpage to start a timer prefilled with the page title.</li>
+            <li><strong>Live Revenue Feedback:</strong> Assign hourly rates per project and watch billable value tick up in real time alongside 1m, 5m, 6m, or 15m rounding rules.</li>
+            <li><strong>Smart Idle Recovery (Keep / Discard / Split Break):</strong> Step away for an unscheduled call or coffee? TempoLock detects inactivity via Chrome's local <code>idle</code> API and lets you keep the time, trim it, or split a clean break right out of the middle.</li>
+            <li><strong>Automatic Midnight Splits:</strong> Late-night deployment running from 11:15 PM to 1:30 AM? TempoLock cleanly splits the entry at <code>00:00</code> so month-end and day-by-day client reports add up without manual edits.</li>
+          </ul>
+
+          <h2>Free 3-Sheet Native Excel (<code>.xlsx</code>) Reports — Zero Cloud Lock-In</h2>
+          <p>
+            Your timesheets shouldn't be trapped behind a cloud login or a CSV-only free tier. TempoLock's client-side spreadsheet engine generates a genuine multi-tab Excel (<code>.xlsx</code>) workbook completely offline:
+          </p>
+          <ol>
+            <li><strong>Summary Sheet:</strong> Project totals, billable vs. non-billable hours, applied rounding, and revenue breakdown.</li>
+            <li><strong>Time Entries Sheet:</strong> Clean line-item log with dates, start/end timestamps, durations, notes, tags, and billable amounts.</li>
+            <li><strong>Web &amp; AI Usage Sheet:</strong> Optional local productivity context showing daily Focus Score and Gen AI / work dwell breakdown.</li>
+          </ol>
+          <p>
+            Need to move machines or archive a tax year? Use <strong>formula-injection-safe CSV</strong>, Markdown tables for GitHub/Notion updates, or one-click <strong>JSON Backup &amp; Restore</strong> — all included in TempoLock Free.
+          </p>
+
+          <h2>Pair Billable Hours with Pomodoro Auto-Blocking</h2>
+          <p>
+            When you bill by the hour or sprint on fixed-fee deliverables, context switching into YouTube Shorts or social feeds destroys real margin. TempoLock's integrated Pomodoro Studio can automatically engage your Focus Shield whenever a work sprint starts — so every tracked block stays distraction-free without running a second extension.
+          </p>
+
+          <h2>Transparent Pro Upgrade When Your Client Roster Grows</h2>
+          <p>
+            TempoLock Free covers unlimited time entries, up to 3 active projects, 2 auto-track domain rules, full Focus Shield &amp; Nuclear Lock, Gen AI Analytics, and every spreadsheet export format forever. When you juggle 4+ clients or want polished deliverables, <strong>TempoLock Pro</strong> ($6/mo or $39/year via Polar.sh, with a 14-day refund guarantee) unlocks unlimited client projects, unlimited domain-to-project auto-tracking rules, and branded printable / Save-as-PDF client invoices with custom business info, invoice prefixes, and tax rates.
+          </p>
+        </section>
+
+        <section class="seo-section">
+          <h2>Start Tracking Billable Time in 60 Seconds</h2>
+          <div class="step-grid">
+            <div class="step-card">
+              <span class="step-num">1</span>
+              <h3>Add TempoLock to Chrome</h3>
+              <p>Install straight from the Chrome Web Store — no email confirmation, no password, and no upfront all-sites warning.</p>
+            </div>
+            <div class="step-card">
+              <span class="step-num">2</span>
+              <h3>Set Your Project &amp; Hourly Rate</h3>
+              <p>Edit the default Client Work project (or add up to 3 projects free) with your currency, hourly rate, and rounding rule.</p>
+            </div>
+            <div class="step-card">
+              <span class="step-num">3</span>
+              <h3>Toggle Anywhere With Ctrl+Shift+U</h3>
+              <p>Use the toolbar popup, dock the Chrome Side Panel beside your code/docs, or hit <code>Ctrl+Shift+U</code> to start and stop instantly.</p>
+            </div>
+            <div class="step-card">
+              <span class="step-num">4</span>
+              <h3>Export Excel (.xlsx) or PDF Invoices</h3>
+              <p>Open the Reports tab at week's end to download a 3-sheet Excel workbook free or print a branded Pro PDF invoice locally.</p>
+            </div>
+          </div>
+        </section>
+
+        <section id="faq" class="seo-section">
+          <h2>Frequently Asked Questions</h2>
+          <div class="faq-list">
+            <details class="faq-item" open>
+              <summary>Does TempoLock work completely offline without creating an account?</summary>
+              <div class="faq-answer">
+                <p>Yes. TempoLock requires zero account signup, email address, or cloud login. All timers, projects, hourly rates, focus rules, and reports run locally inside Chrome via <code>chrome.storage.local</code> and Manifest V3 alarms, so flights or dropped Wi-Fi never interrupt a running session.</p>
+              </div>
+            </details>
+
+            <details class="faq-item">
+              <summary>How does Smart Idle Recovery handle stepping away from the keyboard?</summary>
+              <div class="faq-answer">
+                <p>When Chrome detects inactivity while a timer is running, TempoLock prompts you on return to <strong>Keep</strong> the idle minutes (e.g., for an offline phone call), <strong>Discard</strong> them from the entry, or <strong>Split Break</strong> to carve the away window out cleanly without losing your task context.</p>
+              </div>
+            </details>
+
+            <details class="faq-item">
+              <summary>Are native Excel (.xlsx) exports free in TempoLock?</summary>
+              <div class="faq-answer">
+                <p>Yes. TempoLock Free includes native 3-sheet Excel (<code>.xlsx</code>) workbooks (Summary, Time Entries, and Web &amp; AI Usage), formula-injection-safe CSV, Markdown tables, and full JSON Backup &amp; Restore with zero subscription required.</p>
+              </div>
+            </details>
+
+            <details class="faq-item">
+              <summary>What happens if a late-night billable session crosses midnight?</summary>
+              <div class="faq-answer">
+                <p>TempoLock automatically splits overnight sessions cleanly at <code>00:00</code> across calendar days so your daily totals, weekly summaries, and end-of-month client timesheets stay exact.</p>
+              </div>
+            </details>
+
+            <details class="faq-item">
+              <summary>When would a freelancer upgrade to TempoLock Pro?</summary>
+              <div class="faq-answer">
+                <p>TempoLock Free covers unlimited time entries, up to 3 active projects, 2 auto-track domain rules, full Focus Shield/Nuclear Lock, and all Excel/CSV/Markdown exports. TempoLock Pro ($6/mo or $39/yr via Polar.sh) unlocks unlimited client projects, unlimited auto-track domain rules, and branded printable/Save-as-PDF client invoices with custom business info, invoice prefix, rounding, and tax rates.</p>
+              </div>
+            </details>
+          </div>
+        </section>
+
+        <section class="seo-section">
+          <h2>More TempoLock Guides</h2>
+          <div class="related-guides">
+            <a class="guide-card" href="../stayfocusd-alternative/">
+              <span class="pill-tag pill-crimson" style="width: fit-content;">Focus Blocker</span>
+              <h3>StayFocusd Alternative Without Data Brokers</h3>
+              <p>Compare local-only MV3 storage, zero upfront <code>&lt;all_urls&gt;</code> permissions, Nuclear Lock, Challenge Mode, and URL path blocking.</p>
+              <span class="guide-link">Read StayFocusd comparison →</span>
+            </a>
+
+            <a class="guide-card" href="../track-chatgpt-claude-gemini-usage/">
+              <span class="pill-tag pill-cyan" style="width: fit-content;">AI Analytics</span>
+              <h3>Track ChatGPT, Claude &amp; Gemini Usage Privately</h3>
+              <p>Audit your AI assistant hours manually or automate tracking across 10+ AI platforms locally with zero telemetry.</p>
+              <span class="guide-link">Read Gen AI tracking guide →</span>
+            </a>
+          </div>
+        </section>
+      </div>
+    </article>
+
+    <section class="cta-band">
+      <div class="container">
+        <div class="cta-panel">
+          <h2>Billable Time Tracking That Never Logs You Out</h2>
+          <p>Install TempoLock free on Chrome — zero account walls, live hourly revenue, Idle Recovery, and free 3-sheet native Excel exports built right in.</p>
+          <div class="hero-actions" style="margin-bottom: 0;">
+            <a class="btn btn-primary" href="https://chromewebstore.google.com/detail/tempolock-%E2%80%94-billable-time/ndnhkhjcdkomjdhkhlacanbbddihpknd" target="_blank" rel="noopener noreferrer">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><circle cx="12" cy="12" r="4"/><line x1="21.17" y1="8" x2="12" y2="8"/><line x1="3.95" y1="6.06" x2="8.54" y2="14"/><line x1="10.88" y1="21.94" x2="15.46" y2="14"/></svg>
+              Add to Chrome — Free
+            </a>
+            <a class="btn btn-amber" href="https://buy.polar.sh/polar_cl_2uwxPTgl0hJtYrqJTNR7j8nUe6ezyVCIsJH7k2oMcWi" target="_blank" rel="noopener noreferrer">Get TempoLock Pro ($6/mo)</a>
+            <a class="btn btn-ghost" href="https://chromewebstore.google.com/detail/tempolock-%E2%80%94-billable-time/ndnhkhjcdkomjdhkhlacanbbddihpknd/reviews" target="_blank" rel="noopener noreferrer">Read Chrome Store Reviews</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container footer-row">
+      <div>© 2026 TempoLock · Built with privacy-first local storage.</div>
+      <div class="footer-actions">
+        <div class="footer-links">
+          <a href="../">Home</a>
+          <a href="../privacy.html">Privacy Policy</a>
+          <a href="../terms.html">Terms of Service</a>
+          <a href="https://chromewebstore.google.com/detail/tempolock-%E2%80%94-billable-time/ndnhkhjcdkomjdhkhlacanbbddihpknd/reviews" target="_blank" rel="noopener noreferrer">Reviews</a>
+          <a href="mailto:rodriguezmark321@outlook.com">Support</a>
+        </div>
+        <a class="btn btn-primary btn-sm" href="https://chromewebstore.google.com/detail/tempolock-%E2%80%94-billable-time/ndnhkhjcdkomjdhkhlacanbbddihpknd" target="_blank" rel="noopener noreferrer">Add to Chrome — Free</a>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
